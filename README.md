@@ -1,7 +1,7 @@
 # Nikhila_Rao_Lakku_AI_For_Business_Portfolio
 
 Applied AI for Business – Academic portfolio showcasing machine learning, deep learning, natural language processing, and their applications in business decision-making.
-# Applied AI for Business Portfolio
+# # Applied AI Solutions for Business and Technology
 
 ## Author
 **Nikhila Rao Lakku**
